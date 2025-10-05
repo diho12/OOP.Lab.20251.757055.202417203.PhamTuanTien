@@ -1,0 +1,31 @@
+6.1
+-What happens if users choose “Cancel”?
+
++,We have a table that when we click on yes, no or cancel the value it will return to:
+Button clicked    Return value    Constant
+Yes                    0               JOptionPane.YES_OPTION
+No                     1               JOptionPane.NO_OPTION
+Cancel               2               JOptionPane.CANCEL_OPTION
+Closed (X)         -1              JOptionPane.CLOSED_OPTION
+
++,Inside the file we consider that:  option == JOptionPane.YES_OPTION ? "Yes" : "No"
+In this case we only compare with yes option so on, the other choice will return 0 and the program will 
+display "No"
+
+
+-How to customize the options to users, e.g. only two options: “Yes” and “No”, OR “I do” and “I don’t”?
+(Suggestion: Use Javadocs or using Eclipse/Netbean IDE help.)
+
++,To customize into 2 options yes and no, instead of using JOptionPane.showConfirmDialog() , we use
+JOptionPane.showOptionDialog( 
+parent component, 
+content, 
+tittle, 
+JOptionPane.YES_NO_OPTION,
+JOptionPane.QUESTION_MESSAGE,
+null,
+null, //1st
+null //2st
+);
+
++,Instead of yes/no we can use i do/ i don't by change the 1st and 2nd to other string,that 1st="I DO", 2nd= "I DON'T"
