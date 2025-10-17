@@ -1,0 +1,8 @@
+Question:
+If you create a constructor method to build a DVD by title, then create another constructor method to build a DVD by category, does Java allow you to do this?
+
+Answer:
+
+No, Java does not allow this if both constructors have the same parameter type (e.g., both take a String). When you call the constructor in another class, the compiler cannot tell which one to use because they have identical parameter lists.
+
+However, if the constructors have different parameter types or different numbers of parameters, Java will allow both — this is called constructor overloading.
