@@ -73,6 +73,12 @@ public class DigitalVideoDisc {
 	    this.title = title;
 	}
 	
+	//show disc
+	public String toString() {
+		String discInfo = title + " - " + category + " - " + director + " - " + length + " mins - $" + cost;
+		return discInfo;
+	}
+	
 	//test passing parameter
 	public DigitalVideoDisc changeTitle( String newName) {
 	        return new DigitalVideoDisc(newName);
