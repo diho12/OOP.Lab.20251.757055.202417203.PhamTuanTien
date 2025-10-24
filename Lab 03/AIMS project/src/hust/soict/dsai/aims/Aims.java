@@ -1,3 +1,7 @@
+package hust.soict.dsai.aims;
+
+import hust.soict.dsai.aims.cart.Cart;
+import hust.soict.dsai.aims.disc.DigitalVideoDisc;
 
 public class Aims {
 	public static void main(String[] args) {
@@ -35,7 +39,6 @@ public class Aims {
         // Print total cost of items in the cart
         //System.out.println("Total cost is: " + order.totalCost());
         
-        order.removeDVD();
-        order.showCart();
+        System.out.println("The total cost is " +order.totalCost());
 	}
 }
