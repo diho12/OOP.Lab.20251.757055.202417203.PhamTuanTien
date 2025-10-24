@@ -50,4 +50,13 @@ public class DigitalVideoDisc {
 	public float getCost() {
 		return cost;
 	}
+	public void setTitle(String title) {
+	    this.title = title;
+	}
+
+	//test passing parameter
+	public DigitalVideoDisc changeTitle( String newName) {
+	        return new DigitalVideoDisc(newName);
+	    }
+	
 }
