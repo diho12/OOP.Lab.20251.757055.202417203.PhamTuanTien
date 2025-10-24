@@ -1,30 +1,31 @@
+package hust.soict.dsai.test.cart;
+import hust.soict.dsai.aims.*;
+import hust.soict.dsai.aims.cart.Cart;
+import hust.soict.dsai.aims.disc.DigitalVideoDisc;
 
-public class StoreTest {
+public class CartTest {
     public static void main(String[] args) {
         // Create a new cart
-        Store store = new Store();
+        Cart cart = new Cart();
 
         // Create new dvd objects and add them to the cart
         DigitalVideoDisc dvd1 = new DigitalVideoDisc("The Lion King",
                 "Animation", "Roger Allers", 87, 19.95f);
-        store.addDVD(dvd1);
+        cart.addDVD(dvd1);
 
         DigitalVideoDisc dvd2 = new DigitalVideoDisc("Star Wars",
                 "Science Fiction", "George Lucas", 87, 24.95f);
-        store.addDVD(dvd2);
+        cart.addDVD(dvd2);
 
         DigitalVideoDisc dvd3 = new DigitalVideoDisc("Aladin",
                 "Animation", 18.99f);
-        store.addDVD(dvd3);
+        cart.addDVD(dvd3);
 
         // Test the print method
-
-        
-        store.removeDVD();
-        store.showStore();
+        cart.showCart();
 
         // To-do: Test the search methods here
-        //Cart.searchId(1);
-        //Cart.searchTitle("war");
+        Cart.searchId(1);
+        Cart.searchTitle("war");
     }
 }
