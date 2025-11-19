@@ -1,12 +1,9 @@
 package hust.soict.dsai.aims.media;
 import java.util.*;
 
-public class Book {
-	private String title;
-	private String category;
+public class Book extends Media {
     private List<String> authors= new ArrayList<String>();
-    private float cost;
-    private int id;
+
 
 	public Book() {
 		// TODO Auto-generated constructor stub

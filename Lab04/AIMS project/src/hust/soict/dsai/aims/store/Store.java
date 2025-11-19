@@ -2,7 +2,7 @@ package hust.soict.dsai.aims.store;
 
 import java.util.Scanner;
 
-import hust.soict.dsai.aims.disc.DigitalVideoDisc;
+import hust.soict.dsai.aims.media.DigitalVideoDisc;
 
 public class Store {
 	private DigitalVideoDisc itemInStore[] = new DigitalVideoDisc[100];
