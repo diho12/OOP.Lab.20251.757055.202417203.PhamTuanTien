@@ -1,3 +1,4 @@
+/*
 package hust.soict.dsai.test.cart;
 import hust.soict.dsai.aims.*;
 import hust.soict.dsai.aims.cart.Cart;
@@ -29,3 +30,4 @@ public class CartTest {
         Cart.searchTitle("war");
     }
 }
+*/

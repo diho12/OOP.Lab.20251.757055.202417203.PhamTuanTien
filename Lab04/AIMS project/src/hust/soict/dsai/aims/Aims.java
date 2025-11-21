@@ -16,7 +16,7 @@ public class Aims {
             87,
             19.95f
         );
-        order.addDVD(dvd1);
+        order.addMedia(dvd1);
 
         DigitalVideoDisc dvd2 = new DigitalVideoDisc(
             "Star Wars",
@@ -25,7 +25,7 @@ public class Aims {
             87,
             24.95f
         );
-        order.addDVD(dvd2);
+        order.addMedia(dvd2);
 
         DigitalVideoDisc dvd3 = new DigitalVideoDisc(
             "Aladdin",
@@ -34,7 +34,7 @@ public class Aims {
             90,
             18.99f
         );
-        order.addDVD(dvd3);
+        order.addMedia(dvd3);
 
         // Print total cost of items in the cart
         //System.out.println("Total cost is: " + order.totalCost());
