@@ -17,5 +17,9 @@ public abstract class Media {
 		this.id=id;
 		// TODO Auto-generated constructor stub
 	}
+	
+	public float getCost(){
+		return cost;
+	}
 
 }
