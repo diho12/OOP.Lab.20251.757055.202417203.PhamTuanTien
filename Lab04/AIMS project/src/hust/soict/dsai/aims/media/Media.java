@@ -21,5 +21,8 @@ public abstract class Media {
 	public float getCost(){
 		return cost;
 	}
+	public String getTitle() {
+		return title;
+	}
 
 }
