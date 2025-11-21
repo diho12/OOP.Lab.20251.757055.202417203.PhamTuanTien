@@ -1,7 +1,7 @@
 package hust.soict.dsai.aims.cart;
 import java.util.Scanner;
 
-import hust.soict.dsai.aims.disc.DigitalVideoDisc;
+import hust.soict.dsai.aims.media.DigitalVideoDisc;
 
 public class Cart {
 	Scanner sc= new Scanner(System.in);
