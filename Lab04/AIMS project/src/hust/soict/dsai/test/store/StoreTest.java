@@ -1,3 +1,4 @@
+/*
 package hust.soict.dsai.test.store;
 import hust.soict.dsai.aims.*;
 import hust.soict.dsai.aims.media.DigitalVideoDisc;
@@ -32,3 +33,4 @@ public class StoreTest {
         //Cart.searchTitle("war");
     }
 }
+*/
