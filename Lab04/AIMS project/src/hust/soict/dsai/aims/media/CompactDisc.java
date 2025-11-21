@@ -1,10 +1,19 @@
 package hust.soict.dsai.aims.media;
 import java.util.*;
 
-public class CompactDisc extends Disc {
+public class CompactDisc extends Disc implements Playable {
 	private String artist;
 	private List<Track> tracks= new ArrayList<Track>();
 	private static int lengths =0;
+	
+	public void play() {
+        System.out.println("Playing CD: " + title);
+        System.out.println("CD length: " + lengths);
+
+        for (Track track : tracks) {
+            track.play();
+        }
+    }
 	
 	public CompactDisc(String director,int length,String title,String category,float cost,int id,String artist) {
 		super(director, length, title, category, cost, id);
