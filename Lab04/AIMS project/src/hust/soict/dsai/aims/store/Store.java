@@ -11,7 +11,7 @@ public class Store {
 		
 	}
 	
-	public void addMedia(Media media ) {
+	public void addMedia(Media media) {
 		itemOrdered.add(media);
 		System.out.println("Adding complete");
 	}
@@ -25,8 +25,26 @@ public class Store {
 	}
 
 	public void showStore() {
+		int c=0;
 		for(Media med: itemOrdered) {
-			System.out.println("Mat hang " +med.getTitle() + " ,cost:" +med.getCost());
+			c++;
+			System.out.println(c +"Mat hang " +med.getTitle() + " ,cost:" +med.getCost());
 		}
 	}
+	
+	public Media searchByTitle(String x) {
+		for(Media med: itemOrdered) {
+			if(med.getTitle().equalsIgnoreCase(x)) return med;
+		}
+		System.out.println("Can not found.");
+		return null;
+	}
+	
+	public Media searchById(int x) {
+		if(x> itemOrdered.size() || x<=0) return null; 
+		x--;
+		return itemOrdered.get(x);
+	}
+	
+	
 }

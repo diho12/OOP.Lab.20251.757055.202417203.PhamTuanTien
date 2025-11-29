@@ -1,4 +1,5 @@
 package hust.soict.dsai.aims.media;
+import java.util.*;
 
 public class Track implements Playable {
 	protected String title;
@@ -13,5 +14,20 @@ public class Track implements Playable {
 		this.title=title;
 		this.length=length;
 	}
+	
+	public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
 
+        if (o == null || !(o instanceof Track)) {
+            return false;
+        }
+
+        Track track = (Track) o;
+
+        return this.length == track.length && 
+               Objects.equals(this.title, track.title);
+    }
+	
 }

@@ -36,6 +36,11 @@ public class CompactDisc extends Disc implements Playable {
 		if(tracks.contains(a)) {tracks.remove(a); length-=a.length;}
 		else System.out.println("Author does not exist!");
 	}
-
+	
+	public String toString() {
+		String discInfo = title + " - " + category + " - " + director + " - " + lengths + " mins - $" + cost;
+		return discInfo;
+	}
+	
 }
 

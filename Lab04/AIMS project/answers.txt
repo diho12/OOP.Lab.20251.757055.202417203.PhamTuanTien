@@ -1,0 +1,48 @@
+Question 1: Which classes in the AIMS project are aggregates of other classes? Do the constructors of these whole classes correctly initialize their component parts?
+
+The primary aggregations found in the project are:
+	+,Store aggregates a list of Media objects.
+	+,Cart aggregates a list of Media objects.
+	+,CompactDisc aggregates a list of Track objects.
+	+,Book aggregates a list of authors (String objects).
+
+Regarding constructor initialization:
+	-Each class acting as a "whole" must properly initialize its internal collection members within its constructor to prevent a NullPointerException.
+	-The necessary initializations are:
+		+,Cart should initialize its itemsOrdered list.
+		+,Store should initialize its itemsInStore list.
+		+,CompactDisc should initialize its tracks list.
+		+,Book should initialize its authors list.
+	-If any of these constructors fail to initialize the lists, they must be corrected immediately.
+
+Question 2: When overriding equals(Object o) in the Media class, what should happen if the passed object is not an instance of Media?
+-If the object passed to the equals() method is not an instance of Media (or one of its subclasses), the method must return false.
+-This ensures that comparisons are only attempted between related objects.
+-A typical implementation starts with checking the instance type before proceeding to compare critical attributes.
+
+Question 3: When iterating through a list of Media objects and calling toString(), what happens? Explain the behavior.
+-This behavior is a fundamental demonstration of Polymorphism (dynamic method dispatch) in Java.
+-Even though the list is declared as ArrayList<Media>, Java determines which method to execute based on the actual runtime type of the object.
+-The correct overridden method is executed for each item:
+	+,A Book object calls Book.toString().
+	+,A DigitalVideoDisc object calls DigitalVideoDisc.toString().
+	+,A CompactDisc object calls CompactDisc.toString().
+
+->Consequently, each item prints different content because the overridden toString() method specific to its subclass is executed.
+
+Question 4: Comparable vs. Comparator
+(a) Which class should implement Comparable?
+-The class Media should implement the Comparable<Media> interface.
+-This provides a single, consistent natural ordering for all media types.
+
+(b) How should compareTo() be implemented to reflect the ordering?
+-The compareTo() method must prioritize the title comparison, then fall back to the secondary sorting criterion (descending cost).
+-It first compares titles (alphabetically, case-insensitive). If titles are identical, it compares costs in descending order.
+
+(c) Can we have two ordering rules using only Comparable?
+-The Comparable interface only allows for the definition of one natural ordering. To support multiple different sorting rules, you must use separate Comparator objects.
+
+(d) If DVDs have a different ordering rule (title → decreasing length → cost), how would you support this?
+-The correct and recommended approach is to create a dedicated Custom Comparator class specifically for DigitalVideoDisc objects.
+-This maintains the integrity of the base Media.compareTo() method.
+-The Custom Comparator's logic would be: compare by title, then compare by length (descending), and finally, compare by cost.
