@@ -1,0 +1,30 @@
+1. Compare Swing and AWT Elements (Section 1.3)
+Question/Requirement: Compare Swing and AWT elements, particularly the top-level containers and the corresponding component class names.
+
+-ans:
+
+Programming with AWT and Swing shares similarities, but key differences exist, especially regarding top-level containers and component types.
+
+Note:					AWT			Swing
+Top-Level Container			Frame			JFrame
+Text Input/Output			TextField			JTextField
+Label Component			Label			JLabel
+Component Addition			add directly		add to content-pane
+
+12.Exception Handling Basics (Section 12 - Implicit)
+Question: What is the primary purpose of using a user-defined exception (like PlayerException in the lab) and employing try-catch blocks in an application like AIMS?
+
+-ans:
+The primary purpose is to introduce robustness and controlled error handling to the application:
+	+,User-defined Exceptions (e.g., PlayerException): They allow the programmer to create specific, meaningful error types that represent domain-specific problems (e.g., a media item cannot be played because it has invalid data like zero tracks). This makes the code easier to read, debug, and maintain.
+
+	+,try-catch Blocks: These are used to separate error-handling code from normal program logic. They allow the program to gracefully recover from, or at least respond to, runtime errors (exceptions) without crashing. For example, catching a PlayerException allows the program to inform the user via a dialog box instead of abruptly terminating.
+
+15. Implementation Requirement for equals() Method (Section 15)
+Question: When modifying the equals() method of the Media class to define equality based only on the object's title, what two types of exceptions must be checked for, and what operator is recommended for one of these checks?
+
+-ans:
+When overriding the equals() method, you must defensively check for the following exceptions/conditions:
+	+,NullPointerException: You must check if the object being compared (obj) is null. If it is, the method should return false.
+
+	+,ClassCastException: You must ensure the object being compared (obj) is an instance of the current class (Media) or a subclass before attempting to cast it. The recommended operator for this check is instanceof.
